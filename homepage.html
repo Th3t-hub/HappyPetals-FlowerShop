@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flower Shop</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  body {
+    background: #f9f4f8;
+    display: flex;
+    height: 100vh;
+  }
+  #sidebar {
+    width: 250px;
+    height: 100%;
+    position: fixed;
+    background: #ffc0cb;
+    padding: 20px 0;
+    box-shadow: 10px 0 20px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+  }
+  #sidebar a {
+    display: block;
+    padding: 15px 30px;
+    color: white;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+  #sidebar a:hover {
+    background: #a5d6a7;
+  }
+  .content {
+    margin-left: 260px;
+    padding: 40px;
+    flex-grow: 1;
+  }
+  .product-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    text-align: center;
+    padding: 20px;
+  }
+  .product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+</style>
+</head>
+<body>
+<div id="sidebar">
+  <a href="index.php">Home</a>
+  <a href="rose.php">Roses</a>
+  <a href="tulip.php">Tulips</a>
+  <a href="lily.php">Lilies</a>
+  <a href="other_flowers.php">Other Flowers</a>
+  <a href="cart.php">Cart</a>
+  <a href="checkout.php">Checkout</a>
+</div>
+<div class="content">
+  <h1>Welcome to Loops & Stitches</h1>
+  <div class="shop">
+    <div class="product-card">
+      <img src="images/rose.jpg" alt="Rose Bouquet">
+      <h3>Red Rose Bouquet</h3>
+      <p>$20.00</p>
+    </div>
+    <div class="product-card">
+      <img src="images/tulip.jpg" alt="Tulip Basket">
+      <h3>Tulip Basket</h3>
+      <p>$25.00</p>
+    </div>
+    <div class="product-card">
+      <img src="images/lily.jpg" alt="Lily Arrangement">
+      <h3>Lily Arrangement</h3>
+      <p>$40.00</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

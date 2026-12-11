@@ -1,0 +1,17 @@
+{
+    "name": "thebl/mini_shop",
+    "autoload": {
+        "psr-4": {
+            "Thebl\\MiniShop\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Renn",
+            "email": "theblackmonster56@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    }
+}

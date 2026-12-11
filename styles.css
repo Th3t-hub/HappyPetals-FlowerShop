@@ -1,0 +1,234 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Header */
+.header {
+    background-color: #f8f1f1;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2em;
+    color: #d45d79;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #d45d79;
+}
+
+/* Hero Section */
+.hero {
+    background: #fce4ec;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    color: #333;
+}
+
+.hero p {
+    color: #555;
+    margin: 20px 0;
+    font-size: 1.2em;
+}
+
+.btn {
+    background-color: #d45d79;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #c74467;
+}
+
+
+
+/* Shop Section */
+.shop {
+    padding: 50px 0;
+    background: #f8f1f1;
+}
+
+.shop h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.shop-item {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.shop-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.shop-item h3 {
+    margin: 15px 0 10px;
+    color: #333;
+}
+
+.shop-item p {
+    margin: 10px 0;
+    color: #555;
+}
+
+/* Tutorials Section */
+.tutorials {
+    padding: 50px 0;
+    background: #fff;
+    text-align: center;
+}
+
+.tutorials h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.tutorials p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* About Section */
+.about {
+    padding: 50px 0;
+    background: #f8f1f1;
+    text-align: center;
+}
+
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 20px auto;
+  max-width: 300px;
+}
+
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #555;
+}
+.about h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.about p {
+    margin-bottom: 20px;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Contact Section */
+.contact {
+    padding: 50px 0;
+    background: #fff;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact input, .contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact button {
+    background-color: #d45d79;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #c74467;
+}
+
+/* Footer */
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
