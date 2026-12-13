@@ -91,18 +91,6 @@ See [`SETUP_GUIDE.md`](SETUP_GUIDE.md) for the XAMPP and database setup outline,
 - **Report date:** March 2025
 - **Supervisor:** Dr. Gant Gaw Wutt Mhon, Lecturer, Information Technology Supporting and Maintenance
 
-### Group members
-
-- Mg Bhone Thant Nay (Leader) — VCS-85
-- Ma Ei Myat Thu — VCS-54
-- Ma Ei Sandar Pyae — VCS-55
-- Ma Nu Nandar Hlaing — VCS-66
-- Ma Hsu Myat Hnin Zan — VCS-70
-- Ma Cho Wai Lwin — VCS-74
-- Mg Chan Lin Khant — VCS-79
-- Ma Thet Htar Moe Myint — VCS-86
-- Ma Hsu Myat Wai — VCS-91
-- Ma Hnin Su Mon — VCS-99
 
 ## Security and publication warning
 
